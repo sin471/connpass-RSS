@@ -1,2 +1,134 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>和歌山のイベント</title><link>https://connpass.com/explore/</link><description>和歌山のイベント情報</description><atom:link href="https://connpass.com/explore/" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>https://raw.githubusercontent.com/sin471/connpass-RSS/refs/heads/main/image/connpass_logo_4.png</url><title>和歌山のイベント</title><link>https://connpass.com/explore/</link></image><language>ja</language><lastBuildDate>Fri, 04 Dec 2026 22:15:39 +0000</lastBuildDate></channel></rss>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>和歌山のイベント</title><link>https://connpass.com/explore/</link><description>和歌山のイベント情報</description><atom:link href="https://connpass.com/explore/" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>https://raw.githubusercontent.com/sin471/connpass-RSS/refs/heads/main/image/connpass_logo_4.png</url><title>和歌山のイベント</title><link>https://connpass.com/explore/</link></image><language>ja</language><lastBuildDate>Sat, 05 Dec 2026 22:05:39 +0000</lastBuildDate><item><title>CoderDojo和歌山#96</title><link>https://coderdojowakayama.connpass.com/event/413983/</link><description>&lt;ul&gt;&lt;li&gt;🗓 開始: 2026年12月20日(日) 14:00&lt;/li&gt;&lt;li&gt;🕐 終了: 2026年12月20日(日) 16:00&lt;/li&gt;&lt;li&gt;📍 会場: 和歌山県民文化会館&lt;/li&gt;&lt;li&gt;🏢 住所: 和歌山県和歌山市小松原通１丁目１番地&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Scratchでゲームづくり・前回の続きもOK／はじめての人も歓迎&lt;/p&gt;&lt;div&gt;&lt;h1&gt;CoderDojo和歌山 2026年12月開催&lt;/h1&gt;
+&lt;p&gt;Scratchでゲームをつくる、前回の作品の続きを進める、新しく気になることを試す。12月も、それぞれの「やってみたい」を持ち寄って、ものづくりを楽しみましょう。&lt;/p&gt;
+&lt;p&gt;プログラミングがはじめての人も、久しぶりの人も歓迎です。友だちを誘っての参加も大歓迎。何をつくるか決まっていなくても、メンターと相談しながら始められます。&lt;/p&gt;
+&lt;h2&gt;開催概要&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;日時&lt;/strong&gt;：2026年12月20日（日）14:00〜16:00&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;場所&lt;/strong&gt;：和歌山県民文化会館&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;対象&lt;/strong&gt;：7歳〜17歳（小学生〜高校生）&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;参加費&lt;/strong&gt;：無料&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;定員&lt;/strong&gt;：10名（パソコン貸出3名・持込7名）&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;会議室は参加登録した方に、このページの「参加者への情報」でお知らせします。&lt;/p&gt;
+&lt;h2&gt;今回は何をつくろう？&lt;/h2&gt;
+&lt;h3&gt;Scratchで自分だけのゲームづくり&lt;/h3&gt;
+&lt;p&gt;キャラクターを動かすところから、追いかけっこ、迷路、クリックすると点数が増えるゲームなどに挑戦してみませんか。はじめての人は小さな仕組みから。経験のある人は、ステージや効果音を追加したり、遊びやすく工夫したりしてみましょう。&lt;/p&gt;
+&lt;h3&gt;前回の続きも、家でつくっている作品もOK&lt;/h3&gt;
+&lt;p&gt;「あと少しでできそう」「ここで困っている」「新しい機能を足したい」。そんな作品を持ってきてください。前回参加していなくても大丈夫です。自分のペースで進めながら、メンターやほかの参加者と一緒に考えましょう。&lt;/p&gt;
+&lt;h3&gt;ほかのやってみたいことも相談しよう&lt;/h3&gt;
+&lt;p&gt;教育版マインクラフト、VTuberのしくみ、プログラミングや電子工作など、気になっていることをスタッフに教えてください。用意できる機材や環境を確認し、できるところから取り組みます。特定の教材や機材、ライセンスの提供をお約束するものではありません。&lt;/p&gt;
+&lt;p&gt;CoderDojoは、全員が同じ課題をこなす授業ではなく、一人ひとりの「つくりたい」を応援する場です。できたことだけでなく、試したことや困っていることも、気軽に見せ合いましょう。&lt;/p&gt;
+&lt;h2&gt;当日の流れ（目安）&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;14:00〜14:15　はじめの案内・今日やりたいことを相談&lt;/li&gt;
+&lt;li&gt;14:15〜15:40　作品づくり・試してみる時間&lt;/li&gt;
+&lt;li&gt;15:40〜15:55　できたこと・気づいたことを見せ合う&lt;/li&gt;
+&lt;li&gt;15:55〜16:00　片付け&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;持ち物・参加方法&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;ノートパソコン（貸出希望の方は「PC貸出」枠でお申し込みください）&lt;/li&gt;
+&lt;li&gt;電源アダプタ&lt;/li&gt;
+&lt;li&gt;続きをつくりたい作品のデータや、使いたい教材&lt;/li&gt;
+&lt;li&gt;筆記用具、飲み物&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;小学生は、できるだけ保護者の方と一緒にご参加ください。友だちと参加する場合も、一人ずつ参加登録をお願いします。&lt;/p&gt;
+&lt;p&gt;「初めてで何をすればいいかわからない」という方も、そのまま来ていただいて大丈夫です。まずは一緒に、やってみたいことを見つけましょう。&lt;/p&gt;&lt;/div&gt;</description><guid isPermaLink="false">https://coderdojowakayama.connpass.com/event/413983/</guid><pubDate>Tue, 24 Nov 2026 16:20:47 +0900</pubDate></item><item><title>ゆるいLT会(和歌山) - 働きすぎないためのAI活用</title><link>https://yuruwaka.connpass.com/event/414388/</link><description>&lt;ul&gt;&lt;li&gt;🗓 開始: 2026年12月26日(土) 13:30&lt;/li&gt;&lt;li&gt;🕐 終了: 2026年12月26日(土) 15:30&lt;/li&gt;&lt;li&gt;📍 会場: SOUNE COWORKING&lt;/li&gt;&lt;li&gt;🏢 住所: 和歌山市本町3丁目32番地&lt;/li&gt;&lt;li&gt;🏷️ ハッシュタグ: #yuruwaka&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;発表をきっかけに、みんなで考える勉強会&lt;/p&gt;&lt;div&gt;&lt;p&gt;この会は毎回異なるテーマに沿ったLT登壇者を募集して、発表と雑談を繰り返す勉強会です。&lt;/p&gt;
+&lt;p&gt;今回のテーマは「働きすぎないためのAI活用」です。
+年末の開催ということで、仕事納めをして参加される方もいるかもしれません。
+ということで、年末だけでなく年を越えてからも、"働きすぎない"工夫をテーマとしました。&lt;/p&gt;
+&lt;p&gt;本LT会ではLTと雑談を交互に行います。
+LTの発表者だけでなく聴講者の方も、思ったことを自由に・気軽に発信できる場になればと思っています。&lt;/p&gt;
+&lt;h2&gt;ゆるい勉強会シリーズの趣旨・説明について&lt;/h2&gt;
+&lt;p&gt;&lt;a href="https://knowledge.heritage-arrow.jp/2026/02/11/what-is-yuruwaka-community/" rel="nofollow"&gt;ゆるい勉強会（和歌山）はどういう場所か&lt;/a&gt; の記事をお読みください。&lt;/p&gt;
+&lt;h2&gt;本勉強会の参加対象&lt;/h2&gt;
+&lt;p&gt;この会は、オープンな会なので誰でも参加できます。会社員でも、学生でも、個人事業主でも、フリーターでも。 
+こんな人に来て欲しいです。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;テーマに関心があって技術を磨きたいフリーランス・エンジニア・デザイナー&lt;/li&gt;
+&lt;li&gt;仕事や技術で気になることがあって色んな人の話を聞きたい人&lt;/li&gt;
+&lt;li&gt;雑談しながら誰かの力になりたい人&lt;/li&gt;
+&lt;li&gt;LT会に参加したことがないが、聞き手として参加してみたい人&lt;/li&gt;
+&lt;li&gt;小規模で参加しやすいイベントに、ゆるっと参加したい人&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;なお、イベント参加者の連絡・交流のためのDiscordサーバーを用意しています。イベントに申し込みすると、参加者への情報として表示されますのでぜひ参加してください。&lt;/p&gt;
+&lt;h2&gt;日時・会場&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;2026/12/26（土） 13:30 - 15:30&lt;/li&gt;
+&lt;li&gt;会場：SOUNE COWORKING &lt;a href="https://coworking.soune.co.jp/" rel="nofollow"&gt;https://coworking.soune.co.jp/&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;住所：〒640-8033　和歌山市本町3丁目32番地&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;アクセス：&lt;a href="https://coworking.soune.co.jp/access/" rel="nofollow"&gt;https://coworking.soune.co.jp/access/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;全ての時間が調整つかない場合、途中参加、途中退室でも問題ありません。
+ただ、事前に連絡はいただけると助かります。&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2&gt;タイムテーブル&lt;/h2&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;時間&lt;/th&gt;
+&lt;th&gt;内容&lt;/th&gt;
+&lt;th&gt;登壇者&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;13:30&lt;br&gt; -&lt;br&gt;13:40&lt;/td&gt;
+&lt;td&gt;&lt;br&gt;オープニング + 参加者の自己紹介（10分）&lt;/td&gt;
+&lt;td&gt;&lt;br&gt;-&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;13:40&lt;br&gt; -&lt;br&gt;14:05&lt;/td&gt;
+&lt;td&gt;第1セッション &lt;br&gt; →LT(5分) + 質疑・雑談 &lt;br&gt; -------------------------- &lt;br&gt;LT1：&lt;/td&gt;
+&lt;td&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;LT1：&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;14:05&lt;br&gt; -&lt;br&gt;14:30&lt;/td&gt;
+&lt;td&gt;第2セッション &lt;br&gt; →LT(5分) + 質疑・雑談 &lt;br&gt; -------------------------- &lt;br&gt;LT2：&lt;/td&gt;
+&lt;td&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;LT2：&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;14:30&lt;br&gt; -&lt;br&gt;14:35&lt;/td&gt;
+&lt;td&gt;&lt;br&gt;休憩（5分）&lt;/td&gt;
+&lt;td&gt;&lt;br&gt;-&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;14:35&lt;br&gt; -&lt;br&gt;15:00&lt;/td&gt;
+&lt;td&gt;第3セッション &lt;br&gt; →LT(5分) + 質疑・雑談 &lt;br&gt; -------------------------- &lt;br&gt;LT3：&lt;/td&gt;
+&lt;td&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;LT3：&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;15:00&lt;br&gt; -&lt;br&gt;15:25&lt;/td&gt;
+&lt;td&gt;第4セッション &lt;br&gt; →LT(5分) + 質疑・雑談 &lt;br&gt; -------------------------- &lt;br&gt;LT4：&lt;/td&gt;
+&lt;td&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;LT4：&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;15:25&lt;br&gt; -&lt;br&gt;15:30&lt;/td&gt;
+&lt;td&gt;&lt;br&gt;クロージング（5分）&lt;/td&gt;
+&lt;td&gt;&lt;br&gt;-&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;hr&gt;
+&lt;p&gt;※登壇順は、当日変更の可能性があります。&lt;/p&gt;
+&lt;h2&gt;LT登壇者を募集中&lt;/h2&gt;
+&lt;p&gt;5分のLTでご登壇いただける方を募集中です。一つの枠について、LT → 質疑 → 雑談という流れで25分に収めたいと思います。
+テーマに沿うものであれば、内容のレベルは全く問いません。
+「LT会に参加したことがない」「LT会で発表したことがないけど、発表してみたい」という方も主な参加対象としていますので、ぜひ気軽に今回の場を活用いただければと思います。&lt;/p&gt;
+&lt;h2&gt;参加費&lt;/h2&gt;
+&lt;p&gt;会場は、コワーキングスペースの中になりますので、コワーキングスペースの利用費がかかります。
+利用費は、利用時間に応じて各自支払うようお願いします。&lt;/p&gt;
+&lt;p&gt;会員かどうか、利用時間はどれくらいか、により利用料金は違いますのです、詳細は以下を確認してください。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://coworking.soune.co.jp/plan/" rel="nofollow"&gt;https://coworking.soune.co.jp/plan/&lt;/a&gt;&lt;/p&gt;
+&lt;h3&gt;参考&lt;/h3&gt;
+&lt;p&gt;非会員のドロップインの場合&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;440 円（税込）/ 時間&lt;/li&gt;
+&lt;li&gt;1,650円（税込） / 1日利用&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;主催者&lt;/h2&gt;
+&lt;p&gt;HeritageArrow 的場達矢&lt;/p&gt;
+&lt;p&gt;X: &lt;a href="https://x.com/mtb_beta" rel="nofollow"&gt;@mtb_beta&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;フリーランスのソフトウェアエンジニア 兼 技術相談役をしています。
+屋号 HeritageArrowでWebサービス開発や生成AIの利活用、DX推進などなどに関わりつつ、その他様々な活動をしてます。例えば、東京と和歌山を行き来しながら生活をしています。&lt;/p&gt;&lt;/div&gt;</description><guid isPermaLink="false">https://yuruwaka.connpass.com/event/414388/</guid><enclosure url="https://media.connpass.com/thumbs/23/da/23da79dbede139551729eb3fbcaf320a.png" length="0" type="image/png"/><pubDate>Thu, 26 Nov 2026 21:28:25 +0900</pubDate></item></channel></rss>
