@@ -1,157 +1,21 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>福岡のイベント</title><link>https://connpass.com/explore/</link><description>福岡のイベント情報</description><atom:link href="https://connpass.com/explore/" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>https://raw.githubusercontent.com/sin471/connpass-RSS/refs/heads/main/image/connpass_logo_4.png</url><title>福岡のイベント</title><link>https://connpass.com/explore/</link></image><language>ja</language><lastBuildDate>Sat, 05 Dec 2026 22:05:51 +0000</lastBuildDate><item><title>2026年12/6(日)第18回CoderDojo早良</title><link>https://coderdojosawara.connpass.com/event/414424/</link><description>&lt;ul&gt;&lt;li&gt;🗓 開始: 2026年12月6日(日) 13:00&lt;/li&gt;&lt;li&gt;🕐 終了: 2026年12月6日(日) 15:00&lt;/li&gt;&lt;li&gt;📍 会場: 百道公民館&lt;/li&gt;&lt;li&gt;🏢 住所: 福岡県福岡市早良区百道3丁目1-2&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;百道公民館&lt;/p&gt;&lt;div&gt;&lt;p&gt;CoderDojo 早良のHPを制作していただきました！&lt;a href="https://coderdojo-sawara.com/" rel="nofollow"&gt;https://coderdojo-sawara.com/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;会場　百道公民館講堂
-百道(ももち)公民館 092-831-2401
-・お願い
-7歳〜12歳のお子さまは保護者の送り迎えをお願いします。
-(＊小学校1.2年生は保護者の方も隣に座っていただき補助をお願いします)&lt;/p&gt;
-&lt;p&gt;・ルール
-時間内にする事は自由です。＊Switchなどのゲームは出来ません(公民館の規則により)
-みんなで助け合い、楽しく学びます。
-最後に、自分の作品や当日したことなどを1人にひとつ、発表してもらえたらと思います。&lt;/p&gt;
-&lt;p&gt;・貸出出来るもの
-micro:bitとmicro:bit専用マイクロマックイーンライト
-マインクラフトやスクラッチの解説本&lt;/p&gt;
-&lt;p&gt;・持ち物
-パソコン、iPadなどのタブレット、飲み物(自分で飲むもの)&lt;/p&gt;
-&lt;p&gt;＊駐車場のお願い＊公民館の駐車場には限りがあります。空きがない場合は近くのコインパーキングへの駐車をお願いします。
-隣の小学校に駐車をしないで下さい。&lt;/p&gt;
-&lt;p&gt;活動の記録のために写真を撮ります。SNSに載せる際は顔が見えないように加工します。写真の件などでご質問がありましたらお伝え下さい。&lt;/p&gt;&lt;/div&gt;</description><guid isPermaLink="false">https://coderdojosawara.connpass.com/event/414424/</guid><enclosure url="https://media.connpass.com/thumbs/6b/be/6bbe022f83ad422d997206e765dd8dd3.png" length="0" type="image/png"/><pubDate>Fri, 27 Nov 2026 09:15:24 +0900</pubDate></item><item><title>【福岡開催】Jev × LINE 意思決定AIで写真・書類を自動仕分けハンズオン</title><link>https://linedevelopercommunity.connpass.com/event/414240/</link><description>&lt;ul&gt;&lt;li&gt;🗓 開始: 2026年12月6日(日) 13:00&lt;/li&gt;&lt;li&gt;🕐 終了: 2026年12月6日(日) 16:00&lt;/li&gt;&lt;li&gt;📍 会場: 宝ビル&lt;/li&gt;&lt;li&gt;🏢 住所: 〒812-0013福岡県福岡市博多区博多駅東1-1-25宝ビル&lt;/li&gt;&lt;li&gt;🏷️ ハッシュタグ: #LINEDC&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;写真フォルダぐちゃぐちゃ問題を軽量AIで解決してみよう&lt;/p&gt;&lt;div&gt;&lt;p&gt;※ 12/1 会場が少し広くして増席するため変更になりました！
-〒812-0013福岡県福岡市博多区博多駅東1-1-25宝ビル　&lt;a href="https://maps.app.goo.gl/bLQ4hci5FeDvZWSP7" rel="nofollow"&gt;https://maps.app.goo.gl/bLQ4hci5FeDvZWSP7&lt;/a&gt;&lt;/p&gt;
-&lt;h2 style="font-size: 1.35em; font-weight: bold; color: #1e1b4b; background-color: #eef2ff; border-left: 6px solid #4f46e5; padding: 12px 16px; margin: 0 0 16px;"&gt;📁 その写真フォルダ、ぐちゃぐちゃになっていませんか？&lt;/h2&gt;
-
-&lt;p&gt;スマホやPCのフォルダに、いろいろな写真が混ざって溜まっていませんか？&lt;/p&gt;
-&lt;p&gt;今回は、その代表的なケースとして &lt;strong&gt;医療者のPC&lt;/strong&gt; を題材にします。医療者のフォルダには、性質のまったく違う写真が混ざって溜まっていきがちです。&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;🩺 経過を残すために撮った、創部や皮膚などの &lt;strong&gt;医療用写真&lt;/strong&gt;&lt;/li&gt;
-&lt;li&gt;📄 紹介状や検査結果、同意書などを控えとして撮った &lt;strong&gt;書類の写真&lt;/strong&gt;&lt;/li&gt;
-&lt;li&gt;👥 学会や勉強会、院内イベントで撮った &lt;strong&gt;人だけの写真&lt;/strong&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;撮るのは一瞬でも、あとで探すときに困ります。「あの書類の写真どこだっけ」とスクロールし続けたり、発表資料に使う写真を探すのに何十分もかかったり。人に見せる前に、医療用写真が紛れ込んでいないか一枚ずつ確かめることもあります。整理しなきゃと思っていても、手作業で仕分ける時間はなかなか取れません。&lt;/p&gt;
-&lt;p&gt;今回のハンズオンでは、この「写真フォルダの仕分け」をAIで自動化してみます。&lt;/p&gt;
-&lt;p&gt;医療はあくまでハンズオンの題材です。医療の知識がなくても、医療者でなくても大丈夫です。写真や書類の整理に困ったことがある方、AIで仕分けを自動化してみたい方なら、どなたでも参加できます。&lt;/p&gt;
-&lt;p&gt;こんな人に来てほしいと思っています。&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;📁 スマホやPCの写真・書類の整理に困ったことがある（職種は問いません）&lt;/li&gt;
-&lt;li&gt;🤖 意思決定モデルやJevが気になっている&lt;/li&gt;
-&lt;li&gt;💻 ollamaでローカルAIを動かしてみたい&lt;/li&gt;
-&lt;li&gt;💬 LINE Botと組み合わせた業務改善に興味がある&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 style="font-size: 1.35em; font-weight: bold; color: #1e1b4b; background-color: #eef2ff; border-left: 6px solid #4f46e5; padding: 12px 16px; margin: 36px 0 16px;"&gt;🧪 ハンズオンでやること&lt;/h2&gt;
-
-&lt;h3&gt;🤖 使うのは「意思決定モデル」&lt;/h3&gt;
-
-&lt;p&gt;チャットのように文章を生成するAIではなく、用意した選択肢の中から「どれに当てはまるか」を判断して返すタイプのAIです。代表例が、TypeSafe AIが2026年9月に公開した &lt;strong&gt;Jev&lt;/strong&gt; です。決められた選択肢から答えを選び、確率や信頼度もいっしょに返してくれるので、プログラムの分岐にそのまま使えます。&lt;/p&gt;
-&lt;p&gt;「医療用写真／書類写真／人の写真のどれか」を判定するのは、まさにこの得意分野です。同じ考え方は、届いた書類の種別判定や問い合わせの振り分けなど、ほかの業務にも応用できます。&lt;/p&gt;
-&lt;h3&gt;💻 ハンズオンは ollama のローカルモデルで&lt;/h3&gt;
-
-&lt;p&gt;Jevを使うには、APIキーの発行や課金設定などの事前準備が必要です。そこで当日は、講師も &lt;strong&gt;ollama&lt;/strong&gt; でPC上に動かすローカルモデルを使って進めます。参加者のみなさんも、基本はollamaで進めてください。APIキーを用意しなくても、手元のPCで試せます。&lt;/p&gt;
-&lt;p&gt;すでにJevのAPIキーを用意し、課金設定まで済ませている方は、Jevで進めてもOKです。&lt;/p&gt;
-&lt;h2 style="font-size: 1.35em; font-weight: bold; color: #1e1b4b; background-color: #eef2ff; border-left: 6px solid #4f46e5; padding: 12px 16px; margin: 36px 0 16px;"&gt;📍 開催概要&lt;/h2&gt;
-
-&lt;h2&gt;会場&lt;/h2&gt;
-&lt;p&gt;※会場変更になりました！&lt;/p&gt;
-&lt;p&gt;2026年12月6日（日）の午後、 福岡県福岡市博多区博多駅東1-1-25宝ビル
-&lt;a href="https://maps.app.goo.gl/bLQ4hci5FeDvZWSP7" rel="nofollow"&gt;https://maps.app.goo.gl/bLQ4hci5FeDvZWSP7&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;オンライン参加はこちらから&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;（YouTube配信URL：要確認）&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;当日は、意思決定モデルとJev、ollamaの紹介、デモから始めます。そのあと各自のPCでollamaを動かし、写真を仕分ける時間に入ります。最後は作ったものを共有して、質疑応答で締めくくります。&lt;/p&gt;
-&lt;p&gt;持ち物はこちらです。&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;💻 ノートパソコン（Windows / Mac）&lt;/li&gt;
-&lt;li&gt;🔌 電源アダプタ&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;事前準備として、ollamaのインストールをお願いします。使うモデルは追ってご案内します。&lt;/p&gt;
-&lt;p&gt;主催は &lt;a href="https://linedevelopercommunity.connpass.com/" rel="nofollow"&gt;LINE Developer Community&lt;/a&gt; です。&lt;/p&gt;
-&lt;p&gt;YouTubeチャンネルへの登録もよろしくおねがいします。&lt;/p&gt;
-&lt;p&gt;&lt;a href="http://www.youtube.com/channel/UCZkYYwmvSA6y7WWLxM5x9IA" rel="nofollow"&gt;http://www.youtube.com/channel/UCZkYYwmvSA6y7WWLxM5x9IA&lt;/a&gt;&lt;/p&gt;
-&lt;h1&gt;タイムテーブル&lt;/h1&gt;
-&lt;ul&gt;
-&lt;li&gt;13:00 開場&lt;/li&gt;
-&lt;li&gt;13:15頃 スタート・趣旨説明&lt;/li&gt;
-&lt;li&gt;13:30頃 意思決定モデルとJevの紹介・デモ&lt;/li&gt;
-&lt;li&gt;14:00頃 ハンズオン / もくもくタイム&lt;/li&gt;
-&lt;li&gt;15:30頃 成果共有・質疑応答&lt;/li&gt;
-&lt;li&gt;16:00 終了&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h1&gt;企画運営・講師紹介&lt;/h1&gt;
-&lt;h3&gt;菅原 のびすけ(すがわら・のびすけ) Twitter : &lt;a href="https://x.com/n0bisuke" rel="nofollow"&gt;https://x.com/n0bisuke&lt;/a&gt;&lt;/h3&gt;
-&lt;p&gt;&lt;img src="https://gs.dhw.ac.jp/hubfs/images/faculty/faculty_nobisuke_img02.jpg" width="300px"&gt;&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;プロトタイピング専門スクール「プロトアウトスタジオ」プロデューサー。
-1989年生まれ。岩手県立大学在籍時にITベンチャー企業の役員を務める。同大学院を卒業後、株式会社LIGにWebエンジニアとして入社し、Web制作に携わる。2016年7月よりdotstudio株式会社を立ち上げ、IoT・モノづくり領域を中心とした研修や教育業に携わっている。2019年4月にプロトタイピング専門スクール「プロトアウトスタジオ」を立ち上げる。2018年4月よりデジタルハリウッド大学大学院の非常勤講師も務めている。
-日本最大規模のIoTコミュニティであるIoTLTの主催、Microsoft MVP Visual Studio and Development Technologies (Node.js)、IBM Champion、世界で22名の第1期LINE API Expertsの一人。&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;h3&gt;ショー@Dr.TechLife X : &lt;a href="https://x.com/swallow248" rel="nofollow"&gt;https://x.com/swallow248&lt;/a&gt;&lt;/h3&gt;
-&lt;blockquote&gt;
-&lt;p&gt;医師としてデジタルツールを駆使した医療・教育のヒントを発信中。耳鼻咽喉頭頸部外科専門医/病理学博士/2024-25IHL理事/ものづくり医療センター2期/SUNABCO DX14th Fukuoka &lt;a href="http://note.com/futaro_/" rel="nofollow"&gt;note.com/futaro_/&lt;/a&gt;&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;h3&gt;内田 直樹 ＠認知症予防 X : &lt;a href="https://x.com/naokiuchid" rel="nofollow"&gt;https://x.com/naokiuchid&lt;/a&gt;&lt;/h3&gt;
-&lt;blockquote&gt;
-&lt;p&gt;福岡市で在宅医療に携わっています。 福岡市を認知症フレンドリーなまちにしていきたい。テクノロジーの活用にも積極的で、自分のクリニックでもAI使い倒してます。最近はポーカーに夢中。医学博士。2025年1月「早合点認知症」、2026年1月「脳にいいスマホ」出版。
-医療・健康福岡県福岡市 &lt;a href="http://taro-cl.com" rel="nofollow"&gt;taro-cl.com&lt;/a&gt;&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;h2 style="font-size: 1.35em; font-weight: bold; color: #1e1b4b; background-color: #eef2ff; border-left: 6px solid #4f46e5; padding: 12px 16px; margin: 36px 0 16px;"&gt;コミュニティ行動規範(Code of Conduct)について&lt;/h2&gt;
-
-&lt;p&gt;本コミュニティは参加する全ての方が不快な思いをすることなく、楽しんでいただくことを目的としております。
-そのために、以下のような行為は禁止されております。&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;ヘイトスピーチ&lt;/li&gt;
-&lt;li&gt;性的な言葉や画像、性別に言及したり、性別により受け取り方の変わる言葉や画像の使用&lt;/li&gt;
-&lt;li&gt;侮辱や軽蔑的、中傷や他者を貶めるような発言&lt;/li&gt;
-&lt;li&gt;他者のプライバシーや私的な情報の無許可での公開&lt;/li&gt;
-&lt;li&gt;その他多様性への配慮を著しく欠く発言や行動&lt;/li&gt;
-&lt;li&gt;食事のみを目的とした参加&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;運営サイドで参加にふさわしくないと判断させて頂いた方は、イベント中ご退席をお願いすることがございます。&lt;/p&gt;
-&lt;p&gt;ハラスメントを受けた、と感じた方は以下までご連絡下さい。
-X @linedc_jp
-E-mail: linedevcom@gmail.com&lt;/p&gt;&lt;/div&gt;</description><guid isPermaLink="false">https://linedevelopercommunity.connpass.com/event/414240/</guid><enclosure url="https://media.connpass.com/thumbs/86/93/8693b7481d58eb27c7d8628a34f3de11.png" length="0" type="image/png"/><pubDate>Fri, 04 Dec 2026 14:27:38 +0900</pubDate></item><item><title>第2回 CoderDojo鞍手</title><link>https://coderdojokurate.connpass.com/event/404973/</link><description>&lt;ul&gt;&lt;li&gt;🗓 開始: 2026年12月6日(日) 13:00&lt;/li&gt;&lt;li&gt;🕐 終了: 2026年12月6日(日) 16:00&lt;/li&gt;&lt;li&gt;📍 会場: 鞍手電子工作教室&lt;/li&gt;&lt;li&gt;🏢 住所: 福岡県鞍手郡鞍手町中山2312-2&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;電子工作とプログラミング&lt;/p&gt;&lt;div&gt;&lt;h1&gt;作品づくりをやってみよう！&lt;/h1&gt;
-&lt;h2&gt;CoderDojo鞍手とは？&lt;/h2&gt;
-&lt;p&gt;CoderDojoはボランティアで運営されている、無料で自由なプログラミングクラブ（道場）です。それぞれのお子さんが自分のやりたいことに取り組み、大人（メンター）がそれをサポートします。&lt;/p&gt;
-&lt;h2&gt;できること&lt;/h2&gt;
-&lt;p&gt;・Raspberry Pi PicoでLED点滅&lt;br&gt;
-・micro:bitでサイコロづくり&lt;br&gt;
-・Pythonでゲームづくり&lt;br&gt;
-・市販の電子工作キット組み立て&lt;br&gt;
-・その他、やりたいことがあればご相談ください&lt;br&gt;
-　タイピングや3Dプリンタ体験なども可能です  &lt;/p&gt;
-&lt;h2&gt;参加対象&lt;/h2&gt;
-&lt;p&gt;小学生、中学生、高校生&lt;br&gt;
-(小学校低学年１、２年のお子さまには保護者さまが横についていただくようお願いします。）&lt;/p&gt;
-&lt;h2&gt;参加費&lt;/h2&gt;
-&lt;p&gt;無料です。&lt;/p&gt;
-&lt;h2&gt;開催場所&lt;/h2&gt;
-&lt;p&gt;鞍手電子工作教室
-　鞍手郡鞍手町中山２３１２ー２
-　（ひよこ本舗吉野堂さんのとなり）&lt;/p&gt;
-&lt;h2&gt;用意するもの&lt;/h2&gt;
-&lt;p&gt;・パソコンまたはタブレット（お持ちの方）  &lt;br&gt;
-・水分補給用の飲み物&lt;br&gt;
-・上履き&lt;br&gt;
-※貸出用ノートパソコンがあります&lt;/p&gt;
-&lt;h2&gt;申し込み方法&lt;/h2&gt;
-&lt;p&gt;connpassからのお申し込み&lt;br&gt;
-・当ページで「このイベントに申し込む」を押してください。&lt;br&gt;
-※電子メールからの申し込みも受け付けます
-　✉️ coderdojo.kurate@gmail.com&lt;/p&gt;
-&lt;h2&gt;CoderDojoとは&lt;/h2&gt;
-&lt;p&gt;[CoderDojo Japan]&lt;a href="https://coderdojo.jp/" rel="nofollow"&gt;https://coderdojo.jp/&lt;/a&gt;  &lt;/p&gt;
-&lt;p&gt;知っておきたいCoderDojo用語&lt;br&gt;
-・Dojo(道場) - プログラミングしにくる場所&lt;br&gt;
-・Ninja(ニンジャ) - 参加している子供達&lt;br&gt;
-・Mentor(メンター) - ニンジャの手助けをする大人&lt;/p&gt;&lt;/div&gt;</description><guid isPermaLink="false">https://coderdojokurate.connpass.com/event/404973/</guid><enclosure url="https://media.connpass.com/thumbs/3c/c0/3cc040f1ae85e9c5cbf2658eef360d01.png" length="0" type="image/png"/><pubDate>Mon, 12 Oct 2026 15:02:56 +0900</pubDate></item><item><title>大人のためのAI入門講座（田川・香春町）12/8 ChatGPTを使ってみる90分</title><link>https://connpass.com/event/415079/</link><description>&lt;ul&gt;&lt;li&gt;🗓 開始: 2026年12月8日(火) 13:00&lt;/li&gt;&lt;li&gt;🕐 終了: 2026年12月8日(火) 14:30&lt;/li&gt;&lt;li&gt;📍 会場: KAWALABO（旧香春小学校2階）&lt;/li&gt;&lt;li&gt;🏢 住所: 福岡県田川郡香春町大字香春751&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;「AIって何？」から。初めての方・パソコンが苦手な方も歓迎（3名から開講）&lt;/p&gt;&lt;div&gt;&lt;h2&gt;どんな講座？&lt;/h2&gt;
-&lt;p&gt;「AIって何？」から始めて、自分のパソコンでChatGPTを実際に使ってみる90分の講座です。
-パソコンやAIが初めての方も歓迎します。頭み方のコツを、実際にAIに話しかけながら学びます。
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>福岡のイベント</title><link>https://connpass.com/explore/</link><description>福岡のイベント情報</description><atom:link href="https://connpass.com/explore/" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>https://raw.githubusercontent.com/sin471/connpass-RSS/refs/heads/main/image/connpass_logo_4.png</url><title>福岡のイベント</title><link>https://connpass.com/explore/</link></image><language>ja</language><lastBuildDate>Sun, 06 Dec 2026 22:11:06 +0000</lastBuildDate><item><title>大人のためのAI入門講座（田川・香春町）12/8 ChatGPTを使ってみる90分</title><link>https://connpass.com/event/415079/</link><description>&lt;ul&gt;&lt;li&gt;🗓 開始: 2026年12月8日(火) 13:00&lt;/li&gt;&lt;li&gt;🕐 終了: 2026年12月8日(火) 14:30&lt;/li&gt;&lt;li&gt;📍 会場: KAWALABO（旧香春小学校2階）&lt;/li&gt;&lt;li&gt;🏢 住所: 福岡県田川郡香春町大字香春751&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;「AIって何？」から。初めての方・パソコンが苦手な方も歓迎（3名から開講）&lt;/p&gt;&lt;div&gt;&lt;h2&gt;どんな講座？&lt;/h2&gt;
+&lt;p&gt;「AIって何？」から始めて、ご自分のスマホやパソコンでChatGPTを実際に使ってみる90分の講座です。
+&lt;strong&gt;スマートフォンだけでも参加できます。&lt;/strong&gt;
+パソコンやAIが初めての方も歓迎します。頼み方のコツを、実際にAIに話しかけながら学びます。
 ChatGPTはログインなしで使える形で進めるので、事前の登録はいりません。&lt;/p&gt;
+&lt;h2&gt;この90分で、たとえばこんなことができるようになります&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;家族へのLINEやお礼の文を、AIに考えてもらう&lt;/li&gt;
+&lt;li&gt;町内会や仕事のお知らせの文を、AIに下書きしてもらう&lt;/li&gt;
+&lt;li&gt;むずかしい説明書きや手紙を、わかりやすい言葉に言い直してもらう&lt;/li&gt;
+&lt;/ul&gt;
 &lt;h2&gt;講座の流れ&lt;/h2&gt;
 &lt;ol&gt;
 &lt;li&gt;AIの歴史&lt;/li&gt;
 &lt;li&gt;いまのAIのしくみ&lt;/li&gt;
 &lt;li&gt;どんな時に役立つか&lt;/li&gt;
-&lt;li&gt;実際に使ってみる（頭み方のコツを自分のパソコンで試します）&lt;/li&gt;
+&lt;li&gt;実際に使ってみる（頼み方のコツを、ご自分のスマホやパソコンで試します）&lt;/li&gt;
 &lt;li&gt;暮らしや仕事での使い方&lt;/li&gt;
 &lt;/ol&gt;
 &lt;p&gt;講師が開発した、日本語で動く6本脚ロボット「アラクネ」も紹介します。&lt;/p&gt;
@@ -161,15 +25,16 @@ ChatGPTはログインなしで使える形で進めるので、事前の登録�
 &lt;li&gt;会場：KAWALABO（旧香春小学校2階）福岡県田川郡香春町大字香春751&lt;/li&gt;
 &lt;li&gt;受講料：3,000円（当日、会場で現金でお支払いください）&lt;/li&gt;
 &lt;li&gt;対象：高校生以上&lt;/li&gt;
-&lt;li&gt;持ち物：Windowsのノートパソコンと充電器（Mac・タブレット・スマートフォンは対象外です）&lt;/li&gt;
+&lt;li&gt;持ち物：スマートフォン、またはノートパソコン（どちらか1台でOK。ChatGPTはブラウザで使うので、アプリの準備はいりません。会場にWi-Fiがあります）&lt;/li&gt;
 &lt;li&gt;同じ内容で、12月15日・22日（火）にも開きます&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;お申し込みが2名以下の回は中止とし、前日までにお知らせします。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;お申し込みが2名以下の回は中止とし、前日までにお知らせします。
+開催する回は、お申し込みがなくても当日そのままお越しいただけます。&lt;/strong&gt;&lt;/p&gt;
 &lt;h2&gt;講師&lt;/h2&gt;
 &lt;p&gt;森田 徹（アルゴ知能情報研究所 代表）&lt;/p&gt;
 &lt;p&gt;大学で約23年間、情報工学の教育と研究に携わり、そのうち20年は初心者向けのプログラミングの講義を受け持ちました。1993年の「日本語でロボットに命令するシステム」（人工知能学会・機械学会）をはじめ、国際学会を含めて数十回、学会で発表しています。&lt;/p&gt;
 &lt;h2&gt;くわしく&lt;/h2&gt;
-&lt;p&gt;&lt;a href="https://algoi.jp/ai-nyumon.html?from=connpass" rel="nofollow"&gt;https://algoi.jp/ai-nyumon.html?from=connpass&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description><guid isPermaLink="false">https://connpass.com/event/415079/</guid><enclosure url="https://media.connpass.com/thumbs/bd/aa/bdaaea9b0fb6d1b91d4240f8bc18f617.png" length="0" type="image/png"/><pubDate>Thu, 03 Dec 2026 17:25:28 +0900</pubDate></item><item><title>Kitakyushu Hardware Meetup #3</title><link>https://kitakyushu-hardware-meetup.connpass.com/event/410394/</link><description>&lt;ul&gt;&lt;li&gt;🗓 開始: 2026年12月8日(火) 18:00&lt;/li&gt;&lt;li&gt;🕐 終了: 2026年12月8日(火) 20:30&lt;/li&gt;&lt;li&gt;📍 会場: COMPASS小倉 イベントスペース&lt;/li&gt;&lt;li&gt;🏢 住所: 福岡県北九州市小倉北区浅野3丁目8番1号 AIMビル 6階&lt;/li&gt;&lt;li&gt;🏷️ ハッシュタグ: #KitakyushuHardwareMeetup&lt;/li&gt;&lt;/ul&gt;&lt;div&gt;&lt;h1&gt;Kitakyushu Hardware Meetup #3&lt;/h1&gt;
+&lt;p&gt;&lt;a href="https://algoi.jp/ai-nyumon.html?from=connpass" rel="nofollow"&gt;https://algoi.jp/ai-nyumon.html?from=connpass&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description><guid isPermaLink="false">https://connpass.com/event/415079/</guid><enclosure url="https://media.connpass.com/thumbs/bd/aa/bdaaea9b0fb6d1b91d4240f8bc18f617.png" length="0" type="image/png"/><pubDate>Sun, 06 Dec 2026 10:25:28 +0900</pubDate></item><item><title>Kitakyushu Hardware Meetup #3</title><link>https://kitakyushu-hardware-meetup.connpass.com/event/410394/</link><description>&lt;ul&gt;&lt;li&gt;🗓 開始: 2026年12月8日(火) 18:00&lt;/li&gt;&lt;li&gt;🕐 終了: 2026年12月8日(火) 20:30&lt;/li&gt;&lt;li&gt;📍 会場: COMPASS小倉 イベントスペース&lt;/li&gt;&lt;li&gt;🏢 住所: 福岡県北九州市小倉北区浅野3丁目8番1号 AIMビル 6階&lt;/li&gt;&lt;li&gt;🏷️ ハッシュタグ: #KitakyushuHardwareMeetup&lt;/li&gt;&lt;/ul&gt;&lt;div&gt;&lt;h1&gt;Kitakyushu Hardware Meetup #3&lt;/h1&gt;
 &lt;p&gt;北九州で「ハードウェアをつくっている人」が集まる、ゆるい LT ＋ 交流会です。&lt;/p&gt;
 &lt;p&gt;第3回は年末回として、&lt;strong&gt;「作りかけ」のハードを気軽に持ち寄る回&lt;/strong&gt;にします。
 完成していなくても、動かなくても、基板だけでも、昔つくったものでも構いません。机に並べて、聞かれたら話す。それだけで参加できます。
@@ -1544,7 +1409,7 @@ AIに相談してみた話、AIとお買い物してみた話&lt;/p&gt;
 &lt;/tr&gt;
 &lt;tr&gt;
 &lt;td&gt;15:25-15:40&lt;/td&gt;
-&lt;td&gt;（仮）GitHub Copilot、Spec Kit &amp;amp; .NET11 関連 アプリ開発関連、実アプリの公開の話&lt;/td&gt;
+&lt;td&gt;商品をカートに入れるのは AI - Agentic Commerce を GitHub Copilot、Spec Kit と .NET 11 Blazor で作る -&lt;/td&gt;
 &lt;td&gt;Shotaro Suzukiさん&lt;/td&gt;
 &lt;/tr&gt;
 &lt;tr&gt;
@@ -1620,7 +1485,7 @@ Postman株式会社テクノロジー エバンジェリスト
 &lt;p&gt;会場のWi-Fiを使用することができます。&lt;/p&gt;
 &lt;h1&gt;🤝行動規範 (Code of Conduct)&lt;/h1&gt;
 &lt;p&gt;こちらをご参照ください。&lt;br&gt;
-&lt;a href="https://www.ai-driven.dev/%E8%A1%8C%E5%8B%95%E8%A6%8F%E7%AF%84/" rel="nofollow"&gt;AI駆動開発勉強会 行動規範&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description><guid isPermaLink="false">https://aid.connpass.com/event/407484/</guid><enclosure url="https://media.connpass.com/thumbs/0e/9e/0e9ef00ffedaa0f26c56a9a3ab87052e.png" length="0" type="image/png"/><pubDate>Sat, 31 Oct 2026 23:15:43 +0900</pubDate></item><item><title>第3回みんなのセキュリティ勉強会</title><link>https://minsec.connpass.com/event/410976/</link><description>&lt;ul&gt;&lt;li&gt;🗓 開始: 2026年12月12日(土) 13:30&lt;/li&gt;&lt;li&gt;🕐 終了: 2026年12月12日(土) 18:00&lt;/li&gt;&lt;li&gt;📍 会場: 九州経済連合会大会議室（電気ビル共創館6階）&lt;/li&gt;&lt;li&gt;🏢 住所: 福岡市中央区渡辺通2丁目1-82&lt;/li&gt;&lt;/ul&gt;&lt;div&gt;&lt;h1&gt;第3回みんなのセキュリティ勉強会&lt;/h1&gt;
+&lt;a href="https://www.ai-driven.dev/%E8%A1%8C%E5%8B%95%E8%A6%8F%E7%AF%84/" rel="nofollow"&gt;AI駆動開発勉強会 行動規範&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description><guid isPermaLink="false">https://aid.connpass.com/event/407484/</guid><enclosure url="https://media.connpass.com/thumbs/0e/9e/0e9ef00ffedaa0f26c56a9a3ab87052e.png" length="0" type="image/png"/><pubDate>Sun, 06 Dec 2026 15:19:37 +0900</pubDate></item><item><title>第3回みんなのセキュリティ勉強会</title><link>https://minsec.connpass.com/event/410976/</link><description>&lt;ul&gt;&lt;li&gt;🗓 開始: 2026年12月12日(土) 13:30&lt;/li&gt;&lt;li&gt;🕐 終了: 2026年12月12日(土) 18:00&lt;/li&gt;&lt;li&gt;📍 会場: 九州経済連合会大会議室（電気ビル共創館6階）&lt;/li&gt;&lt;li&gt;🏢 住所: 福岡市中央区渡辺通2丁目1-82&lt;/li&gt;&lt;/ul&gt;&lt;div&gt;&lt;h1&gt;第3回みんなのセキュリティ勉強会&lt;/h1&gt;
 &lt;p&gt;本会への参加は、学生から社会人まで問いません。セキュリティに興味ある方であれば、本サイトからお申し込みください。&lt;br&gt;
 ※ お申込み多数の場合は定員の上限値を引き上げる場合がございます。&lt;br&gt;
 勉強会の実施後に懇親会を予定しております。&lt;br&gt;
@@ -2844,7 +2709,7 @@ Engineers getting together, active, and grow up in Fukuoka. As part of the “En
 &lt;li&gt;入館確認のため、受付にてConnpass登録名をいただきます。この情報はセキュリティ上の入館処理以外に利用いたしません&lt;/li&gt;
 &lt;/ul&gt;&lt;/div&gt;</description><guid isPermaLink="false">https://classmethod.connpass.com/event/411410/</guid><enclosure url="https://media.connpass.com/thumbs/35/ea/35eaf9fe8348f220235f29b518d79cd6.png" length="0" type="image/png"/><pubDate>Thu, 19 Nov 2026 17:31:32 +0900</pubDate></item><item><title>福岡が好き！を仕事に。vol.1 〜チャリチャリ年末大採用イベント2026〜</title><link>https://charichari.connpass.com/event/414473/</link><description>&lt;ul&gt;&lt;li&gt;🗓 開始: 2026年12月17日(木) 19:00&lt;/li&gt;&lt;li&gt;🕐 終了: 2026年12月17日(木) 21:00&lt;/li&gt;&lt;li&gt;📍 会場: Fukuoka Growth Next&lt;/li&gt;&lt;li&gt;🏢 住所: 福岡県福岡市中央区大名２丁目６−１１&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;日常の工夫から趣味の話まで、『楽しい』をシェアしよう！&lt;/p&gt;&lt;div&gt;&lt;h1&gt;&lt;strong&gt;福岡が好きを仕事に。 〜チャリチャリ年末大採用イベント2026〜&lt;/strong&gt;&lt;/h1&gt;
 &lt;h2&gt;イベント概要&lt;/h2&gt;
-&lt;p&gt;福岡発のシェアサイクル「チャリチャリ」は、現在全国11都市で展開しています。&lt;/p&gt;
+&lt;p&gt;福岡発のシェアサイクル「チャリチャリ」は、現在全国12都市で展開しています。&lt;/p&gt;
 &lt;p&gt;私たちが目指しているのは、単なる「移動手段」の提供ではありません。&lt;/p&gt;
 &lt;p&gt;自転車を通じて、まちの動き方そのものをより良くしていく“まちづくり”の事業です。&lt;/p&gt;
 &lt;p&gt;今回のイベントでは、代表や社員が登壇し、事業の現在地とこれから、 そして「チャリチャリで働くリアル」をざっくばらんにお話しします。&lt;/p&gt;
@@ -2885,7 +2750,7 @@ Engineers getting together, active, and grow up in Fukuoka. As part of the “En
 &lt;p&gt;・当日は受付でお名前を伺います。Peatixのチケット画面をご提示ください。&lt;/p&gt;
 &lt;p&gt;・ご都合が悪くなった場合は、お手数ですがお早めにキャンセル手続きをお願いします。（ほかの方にお席をお譲りできるよう、ご協力をお願いいたします）&lt;/p&gt;
 &lt;p&gt;・イベント中に写真撮影を行い、当社の採用広報（採用サイト・note・SNS等）に使用する場合があります。写りたくない方は、スタッフまでお申し出ください。&lt;/p&gt;
-&lt;p&gt;・ご参加後、アンケートへのご協力をお願いしています。&lt;/p&gt;&lt;/div&gt;</description><guid isPermaLink="false">https://charichari.connpass.com/event/414473/</guid><enclosure url="https://media.connpass.com/thumbs/9a/60/9a605b67016f9307b471ab797540a006.png" length="0" type="image/png"/><pubDate>Fri, 27 Nov 2026 17:49:18 +0900</pubDate></item><item><title>AGI福岡 第13回</title><link>https://agifukuoka.connpass.com/event/411357/</link><description>&lt;ul&gt;&lt;li&gt;🗓 開始: 2026年12月17日(木) 19:00&lt;/li&gt;&lt;li&gt;🕐 終了: 2026年12月17日(木) 21:00&lt;/li&gt;&lt;li&gt;📍 会場: エンジニアカフェ&lt;/li&gt;&lt;li&gt;🏢 住所: 福岡市中央区天神1丁目15番30号&lt;/li&gt;&lt;li&gt;🏷️ ハッシュタグ: #agifukuoka&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;AGI（汎用人工知能）をキーワードに、集い、交流し、議論しましょう。福岡をAGIの都に！&lt;/p&gt;&lt;div&gt;&lt;h1&gt;イベント概要&lt;/h1&gt;
+&lt;p&gt;・ご参加後、アンケートへのご協力をお願いしています。&lt;/p&gt;&lt;/div&gt;</description><guid isPermaLink="false">https://charichari.connpass.com/event/414473/</guid><enclosure url="https://media.connpass.com/thumbs/9a/60/9a605b67016f9307b471ab797540a006.png" length="0" type="image/png"/><pubDate>Sun, 06 Dec 2026 11:40:59 +0900</pubDate></item><item><title>AGI福岡 第13回</title><link>https://agifukuoka.connpass.com/event/411357/</link><description>&lt;ul&gt;&lt;li&gt;🗓 開始: 2026年12月17日(木) 19:00&lt;/li&gt;&lt;li&gt;🕐 終了: 2026年12月17日(木) 21:00&lt;/li&gt;&lt;li&gt;📍 会場: エンジニアカフェ&lt;/li&gt;&lt;li&gt;🏢 住所: 福岡市中央区天神1丁目15番30号&lt;/li&gt;&lt;li&gt;🏷️ ハッシュタグ: #agifukuoka&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;AGI（汎用人工知能）をキーワードに、集い、交流し、議論しましょう。福岡をAGIの都に！&lt;/p&gt;&lt;div&gt;&lt;h1&gt;イベント概要&lt;/h1&gt;
 &lt;p&gt;AGI福岡は、AGI（Artificial General Intelligence、汎用人工知能）をキーワードに、多様なバックグラウンドを持つ人々が集い、交流し、議論する場です。AGIとは、人間の知能のような汎用性を持つAIのことを指します。もしAGIが実現すれば、人類文明に多大な影響を及ぼすと考えられています。  &lt;/p&gt;
 &lt;p&gt;AGI福岡の様子はこちら。&lt;br&gt;
 &lt;a href="https://note.com/yuky_az/n/n010a4dcaa3e7" rel="nofollow"&gt;第1回&lt;/a&gt;/&lt;a href="https://note.com/yuky_az/n/ne9ba9e4c4bf7" rel="nofollow"&gt;第2回&lt;/a&gt;/&lt;a href="https://note.com/yuky_az/n/n416a468a520f" rel="nofollow"&gt;第3回&lt;/a&gt;/&lt;a href="https://note.com/yuky_az/n/ne518231de161" rel="nofollow"&gt;第4回&lt;/a&gt;/&lt;a href="https://note.com/yuky_az/n/n961709c22a94" rel="nofollow"&gt;第5回&lt;/a&gt;/&lt;a href="https://note.com/yuky_az/n/n514d07621e48" rel="nofollow"&gt;第6回&lt;/a&gt;/&lt;a href="https://note.com/yuky_az/n/ndf12811ed53d" rel="nofollow"&gt;第7回&lt;/a&gt;/&lt;a href="https://note.com/yuky_az/n/nd3edd6718112" rel="nofollow"&gt;第8回&lt;/a&gt; /&lt;a href="https://note.com/yuky_az/n/n2af22c75549c" rel="nofollow"&gt;第9回&lt;/a&gt; /&lt;a href="https://note.com/yuky_az/n/n32f7572dc5a4" rel="nofollow"&gt;第10回&lt;/a&gt; 
@@ -3548,7 +3413,7 @@ Micro:bit
 &lt;h1&gt;会場&lt;/h1&gt;
 &lt;p&gt;エンジニアカフェ メインホール
 福岡市中央区天神1丁目15番30号&lt;/p&gt;&lt;/div&gt;</description><guid isPermaLink="false">https://fukuoka-xr-club.connpass.com/event/414576/</guid><enclosure url="https://media.connpass.com/thumbs/de/06/de06e48ce8c8e42c1a38708c91c12610.png" length="0" type="image/png"/><pubDate>Thu, 03 Dec 2026 11:17:25 +0900</pubDate></item><item><title>ゼロから学べるハンズオンロボット設計！</title><link>https://engineercafe.connpass.com/event/414121/</link><description>&lt;ul&gt;&lt;li&gt;🗓 開始: 2026年12月27日(日) 13:00&lt;/li&gt;&lt;li&gt;🕐 終了: 2026年12月27日(日) 14:30&lt;/li&gt;&lt;li&gt;📍 会場: 福岡市エンジニアカフェ（赤煉瓦文化館内）&lt;/li&gt;&lt;li&gt;🏢 住所: 福岡市中央区天神1丁目15番30号&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;物理と数学でひもとく、ロボットが動く仕組み&lt;/p&gt;&lt;div&gt;&lt;p&gt;ロボット設計の入門講座です。車輪で走るロボットを例に、数学や物理が、実際の設計にどう役立つのかを講師の解説と実演を通して学びます。
-速度グラフから加速度や移動距離を読み取り、微分・積分とロボットの動きの関係を考えます。さらに、車体の質量や目標速度、加速時間、車輪の半径をもとに、運動方程式や力のモーメントの考え方を使って、必要な駆動力や車輪のトルク・回転数・出力を見積もります。計算結果をモーターや減速機の選び方にどう活かすかも紹介します。
+運動方程式や力のモーメントの考え方を使って、必要な駆動力や車輪のトルク・回転数・出力を見積もります。計算結果をモーターや減速機の選び方にどう活かすかも紹介します。
 「ロボットを作ってみたいけれど、何から始めればいいかわからない」「ロボット設計の基礎に触れてみたい」という方におすすめです。&lt;/p&gt;
 &lt;h2&gt;開催概要&lt;/h2&gt;
 &lt;ul&gt;
@@ -3601,7 +3466,7 @@ Micro:bit
 &lt;h2&gt;Engineer Cafe&lt;/h2&gt;
 &lt;p&gt;Engineers getting together, active, and grow up in Fukuoka. As part of the “Engineer Friendly City Fukuoka”, inside of Fukuoka City Akarenga Cultural Center, this facility opened on August 21 in 2019. We would like to provide various opportunities for a wide variety of people by enabling engineers to expand their range of more advanced challenges and skills. A facility for engineers born in the public and private sectors.&lt;/p&gt;
 &lt;p&gt;エンジニアカフェには行動規範がございます。ご一読ください。
-&lt;a href="https://engineercafe.jp/ja/topics/3056" rel="nofollow"&gt;https://engineercafe.jp/ja/topics/3056&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description><guid isPermaLink="false">https://engineercafe.connpass.com/event/414121/</guid><enclosure url="https://media.connpass.com/thumbs/9e/85/9e8528aa42fdc1ad0a5b81e2a2f4462d.png" length="0" type="image/png"/><pubDate>Sat, 05 Dec 2026 16:09:08 +0900</pubDate></item><item><title>にんにんLT 2026</title><link>https://connpass.com/event/414936/</link><description>&lt;ul&gt;&lt;li&gt;🗓 開始: 2026年12月28日(月) 18:30&lt;/li&gt;&lt;li&gt;🕐 終了: 2026年12月28日(月) 21:30&lt;/li&gt;&lt;li&gt;📍 会場: ゲームバー Save&lt;/li&gt;&lt;li&gt;🏢 住所: 福岡県福岡市中央区天神３丁目６−１６ オフィスニューガイアクレール 8階 アミューズメントゲームバーSAVE天神店&lt;/li&gt;&lt;li&gt;🏷️ ハッシュタグ: #にんにんLT&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;チキチキ ふざけ納め！1番笑いを取れるのだーーれだ！年末スペシャル！&lt;/p&gt;&lt;div&gt;&lt;h1&gt;イベント概要&lt;/h1&gt;
+&lt;a href="https://engineercafe.jp/ja/topics/3056" rel="nofollow"&gt;https://engineercafe.jp/ja/topics/3056&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description><guid isPermaLink="false">https://engineercafe.connpass.com/event/414121/</guid><enclosure url="https://media.connpass.com/thumbs/9e/85/9e8528aa42fdc1ad0a5b81e2a2f4462d.png" length="0" type="image/png"/><pubDate>Sun, 06 Dec 2026 19:58:12 +0900</pubDate></item><item><title>にんにんLT 2026</title><link>https://connpass.com/event/414936/</link><description>&lt;ul&gt;&lt;li&gt;🗓 開始: 2026年12月28日(月) 18:30&lt;/li&gt;&lt;li&gt;🕐 終了: 2026年12月28日(月) 21:30&lt;/li&gt;&lt;li&gt;📍 会場: ゲームバー Save&lt;/li&gt;&lt;li&gt;🏢 住所: 福岡県福岡市中央区天神３丁目６−１６ オフィスニューガイアクレール 8階 アミューズメントゲームバーSAVE天神店&lt;/li&gt;&lt;li&gt;🏷️ ハッシュタグ: #にんにんLT&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;チキチキ ふざけ納め！1番笑いを取れるのだーーれだ！年末スペシャル！&lt;/p&gt;&lt;div&gt;&lt;h1&gt;イベント概要&lt;/h1&gt;
 &lt;p&gt;あの大人気イベント「にんにんLT」が今年もやってきた！&lt;br&gt;
 「にんにんLT」とは忍者になりすましたエンジニアたちが笑いに全振りしたLT（Laughing Talk）を披露する大会です！&lt;br&gt;
 楽しく笑って年を越しましょう！  &lt;/p&gt;
@@ -4548,7 +4413,7 @@ JAWS-UG福岡。今回は &lt;strong&gt;Media-JAWSとコラボ&lt;/strong&gt; �
 &lt;li&gt;特定の政治、宗教に勧誘する行為&lt;/li&gt;
 &lt;li&gt;会場提供者の許可を得ていない場所への立ち入り&lt;/li&gt;
 &lt;li&gt;その他、公序良俗に反する行為&lt;/li&gt;
-&lt;/ul&gt;&lt;/div&gt;</description><guid isPermaLink="false">https://fukuokaphp.connpass.com/event/414375/</guid><enclosure url="https://media.connpass.com/thumbs/af/0d/af0de1d785b85707faf002075bd974a4.png" length="0" type="image/png"/><pubDate>Fri, 04 Dec 2026 19:58:40 +0900</pubDate></item><item><title>【GDG Fukuoka】みんなのAI使いLT会＆AI最新動向講演</title><link>https://gdgfukuoka.connpass.com/event/413748/</link><description>&lt;ul&gt;&lt;li&gt;🗓 開始: 2027年2月6日(土) 11:00&lt;/li&gt;&lt;li&gt;🕐 終了: 2027年2月6日(土) 18:00&lt;/li&gt;&lt;li&gt;📍 会場: エンジニアカフェ&lt;/li&gt;&lt;li&gt;🏢 住所: 〒810-0001 福岡市中央区天神1丁目15番30号&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;2/6 天神エンジニアカフェ開催｜最新AI動向と日常活用をシェア！&lt;/p&gt;&lt;div&gt;&lt;h2&gt;🚀 イベント概要&lt;/h2&gt;
+&lt;/ul&gt;&lt;/div&gt;</description><guid isPermaLink="false">https://fukuokaphp.connpass.com/event/414375/</guid><enclosure url="https://media.connpass.com/thumbs/af/0d/af0de1d785b85707faf002075bd974a4.png" length="0" type="image/png"/><pubDate>Fri, 04 Dec 2026 19:58:40 +0900</pubDate></item><item><title>【GDG Kyushu】みんなのAI使いLT会＆AI最新動向講演</title><link>https://gdgfukuoka.connpass.com/event/413748/</link><description>&lt;ul&gt;&lt;li&gt;🗓 開始: 2027年2月6日(土) 11:00&lt;/li&gt;&lt;li&gt;🕐 終了: 2027年2月6日(土) 18:00&lt;/li&gt;&lt;li&gt;📍 会場: エンジニアカフェ&lt;/li&gt;&lt;li&gt;🏢 住所: 〒810-0001 福岡市中央区天神1丁目15番30号&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;2/6 天神エンジニアカフェ開催｜最新AI動向と日常活用をシェア！&lt;/p&gt;&lt;div&gt;&lt;h2&gt;🚀 イベント概要&lt;/h2&gt;
 &lt;p&gt;&lt;strong&gt;GDG Fukuoka LT会 #01 ― AIを学ぶ・体験する・共有する&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;GDG Fukuokaでは、AI・テクノロジーに関する特別講演やハンズオン、参加者によるLT（ライトニングトーク）を組み合わせたイベントを開催します！&lt;/p&gt;
 &lt;p&gt;最新の技術動向を学びながら、参加者同士で知識や実践事例を共有し、交流できる場を目指しています。&lt;/p&gt;
@@ -4689,7 +4554,7 @@ JAWS-UG福岡。今回は &lt;strong&gt;Media-JAWSとコラボ&lt;/strong&gt; �
 &lt;li&gt;営業・勧誘行為や他の参加者への迷惑行為はご遠慮ください。&lt;/li&gt;
 &lt;li&gt;イベント中に写真撮影を行う場合があります。撮影・公開に配慮が必要な方はスタッフまでお声がけください。&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;みなさまのご参加・ご登壇をお待ちしています！ 🎉&lt;/p&gt;&lt;/div&gt;</description><guid isPermaLink="false">https://gdgfukuoka.connpass.com/event/413748/</guid><enclosure url="https://media.connpass.com/thumbs/8b/f7/8bf7f4bd00e828f6c0f8bab26c6806b8.png" length="0" type="image/png"/><pubDate>Sat, 05 Dec 2026 13:37:18 +0900</pubDate></item><item><title>北九州Techカンファレンス2026</title><link>https://kitaqtechcon.connpass.com/event/406016/</link><description>&lt;ul&gt;&lt;li&gt;🗓 開始: 2027年2月6日(土) 13:00&lt;/li&gt;&lt;li&gt;🕐 終了: 2027年2月6日(土) 20:30&lt;/li&gt;&lt;li&gt;📍 会場: 麻生情報ビジネス専門学校 北九州校&lt;/li&gt;&lt;li&gt;🏢 住所: 〒802-0001 福岡県北九州市小倉北区浅野２丁目１１−３３&lt;/li&gt;&lt;li&gt;🏷️ ハッシュタグ: #ktqtechcon&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;〜フィジカルAIで、画面のその先へ。〜&lt;/p&gt;&lt;div&gt;&lt;h1&gt;北九州Techカンファレンス2026&lt;/h1&gt;
+&lt;p&gt;みなさまのご参加・ご登壇をお待ちしています！ 🎉&lt;/p&gt;&lt;/div&gt;</description><guid isPermaLink="false">https://gdgfukuoka.connpass.com/event/413748/</guid><enclosure url="https://media.connpass.com/thumbs/8b/f7/8bf7f4bd00e828f6c0f8bab26c6806b8.png" length="0" type="image/png"/><pubDate>Sun, 06 Dec 2026 22:09:30 +0900</pubDate></item><item><title>北九州Techカンファレンス2026</title><link>https://kitaqtechcon.connpass.com/event/406016/</link><description>&lt;ul&gt;&lt;li&gt;🗓 開始: 2027年2月6日(土) 13:00&lt;/li&gt;&lt;li&gt;🕐 終了: 2027年2月6日(土) 20:30&lt;/li&gt;&lt;li&gt;📍 会場: 麻生情報ビジネス専門学校 北九州校&lt;/li&gt;&lt;li&gt;🏢 住所: 〒802-0001 福岡県北九州市小倉北区浅野２丁目１１−３３&lt;/li&gt;&lt;li&gt;🏷️ ハッシュタグ: #ktqtechcon&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;〜フィジカルAIで、画面のその先へ。〜&lt;/p&gt;&lt;div&gt;&lt;h1&gt;北九州Techカンファレンス2026&lt;/h1&gt;
 &lt;h2&gt;フィジカルAIで、画面のその先へ。&lt;/h2&gt;
 &lt;p&gt;学ぶ人と、つくる人が出会う一日&lt;/p&gt;
 &lt;hr&gt;
