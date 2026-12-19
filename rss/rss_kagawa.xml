@@ -1,33 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>香川のイベント</title><link>https://connpass.com/explore/</link><description>香川のイベント情報</description><atom:link href="https://connpass.com/explore/" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>https://raw.githubusercontent.com/sin471/connpass-RSS/refs/heads/main/image/connpass_logo_4.png</url><title>香川のイベント</title><link>https://connpass.com/explore/</link></image><language>ja</language><lastBuildDate>Fri, 18 Dec 2026 19:23:08 +0000</lastBuildDate><item><title>ゼロから始める地図プログラミング</title><link>https://gdgshikoku.connpass.com/event/414614/</link><description>&lt;ul&gt;&lt;li&gt;🗓 開始: 2026年12月19日(土) 13:00&lt;/li&gt;&lt;li&gt;🕐 終了: 2026年12月19日(土) 17:30&lt;/li&gt;&lt;li&gt;📍 会場: e-とぴあ・かがわ クラスルームA&lt;/li&gt;&lt;li&gt;🏢 住所: 香川県高松市サンポート2-1&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;ReactとGoogle Maps APIを使って作る地図アプリ開発&lt;/p&gt;&lt;div&gt;&lt;h1&gt;MapConductor とは何？&lt;/h1&gt;
-&lt;p&gt;Google Maps APIを使ったアプリを作るとき、Android, iOS, React の全部を作るのは大変ですよね。&lt;/p&gt;
-&lt;p&gt;「AIがあるから苦労しない！」と思うかもしれませんが、10万箇所のデータを表示するような地図ならどうでしょうか。
-AIはドキュメントを読んでAPIの使い方は分かりますが、パフォーマンスのチューニングやバグは分かりません。&lt;/p&gt;
-&lt;p&gt;MapConductor（マップコンダクター）が担保するのは、ここです。
-Google Maps APIを実際にAIと開発者がチューニングし、バグを回避して、高いパフォーマンスが出るように調整されています。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;そ・し・て&lt;/strong&gt;、その知識をそのまま他の地図SDK（MapKit、ArcGIS、MapLibreなど）に使うことが出来ます。&lt;/p&gt;
-&lt;h1&gt;google-map-react との違いは？&lt;/h1&gt;
-&lt;p&gt;MapConductorは、他の地図SDKのラッパーライブラリと根本的に違う思想です。&lt;/p&gt;
-&lt;p&gt;例えばgoogle-map-reactは、「Google Maps APIをReactで使うためのラッパーライブラリ」です。
-100% Google Maps APIに特化しています。
-言い換えると、Google Maps APIが提供していないことはできないです。&lt;/p&gt;
-&lt;p&gt;MapConductorは違います。Google Maps APIを使って、新しい地図SDKのAPIを提供しているのです。
-つまりGoogle Maps APIにない機能も、独自で実装して、Google Maps API上で使えるようにしています。&lt;/p&gt;
-&lt;p&gt;今回のハンズオンでは、Reactを使って、Web地図アプリを作ります。その中でGoogle Maps APIにはない機能も触れていきます。&lt;/p&gt;
-&lt;h2&gt;限定10冊、当日参加者にプレゼント&lt;/h2&gt;
-&lt;p&gt;&lt;img alt="" src="https://techbookfest.org/api/image/73GzsSYxfsSk2gx5F4bx8R.png?size=256"&gt;&lt;/p&gt;
-&lt;p&gt;今回参加者には白黒版「地図からはじめるプログラミング  ー React と MapConductor   ー」をプレゼントします。
-当日もテキストとして使います。
-AndroidやiOSは開発したことがある人でも、Reactはない、という方も多いのではないでしょうか。&lt;/p&gt;
-&lt;h2&gt;💻 必要なもの&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;Wifiに接続できるノートパソコン（Windows / macOS / Linux）&lt;/li&gt;
-&lt;li&gt;Webブラウザ（Google Chrome推奨）&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;📚 参加に必要な知識・能力&lt;/h2&gt;
-&lt;p&gt;当日はブラウザの上でコードを書きますので、ある程度タイピングできれば参加できます。&lt;/p&gt;
-&lt;p&gt;JavaScriptやReactの経験は必須ではありません。慣れていない方にも分かるように、基本的な部分から説明します。&lt;/p&gt;
-&lt;p&gt;また、地図やGIS（地理情報システム）に関する専門知識も必要ありません。&lt;/p&gt;&lt;/div&gt;</description><guid isPermaLink="false">https://gdgshikoku.connpass.com/event/414614/</guid><enclosure url="https://media.connpass.com/thumbs/b3/91/b391fd9b2af99b2b135d2b537c17c7bc.png" length="0" type="image/png"/><pubDate>Wed, 16 Dec 2026 13:08:59 +0900</pubDate></item><item><title>★学生限定★　医療現場の課題をITで解決する　＼＼ 医療システム開発1day体験／／</title><link>https://connpass.com/event/413319/</link><description>&lt;ul&gt;&lt;li&gt;🗓 開始: 2027年1月15日(金) 10:00&lt;/li&gt;&lt;li&gt;🕐 終了: 2027年1月15日(金) 17:00&lt;/li&gt;&lt;li&gt;📍 会場: 株式会社ミトラ　本社&lt;/li&gt;&lt;li&gt;🏢 住所: 香川県高松市林町2217番地15　香川産業頭脳化センター&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;ITで医療に何ができるのか、一緒に考えましょう！&lt;/p&gt;&lt;div&gt;&lt;h1&gt;医療を支えるシステムは、どう作られる？&lt;/h1&gt;
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>香川のイベント</title><link>https://connpass.com/explore/</link><description>香川のイベント情報</description><atom:link href="https://connpass.com/explore/" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>https://raw.githubusercontent.com/sin471/connpass-RSS/refs/heads/main/image/connpass_logo_4.png</url><title>香川のイベント</title><link>https://connpass.com/explore/</link></image><language>ja</language><lastBuildDate>Sat, 19 Dec 2026 18:58:48 +0000</lastBuildDate><item><title>★学生限定★　医療現場の課題をITで解決する　＼＼ 医療システム開発1day体験／／</title><link>https://connpass.com/event/413319/</link><description>&lt;ul&gt;&lt;li&gt;🗓 開始: 2027年1月15日(金) 10:00&lt;/li&gt;&lt;li&gt;🕐 終了: 2027年1月15日(金) 17:00&lt;/li&gt;&lt;li&gt;📍 会場: 株式会社ミトラ　本社&lt;/li&gt;&lt;li&gt;🏢 住所: 香川県高松市林町2217番地15　香川産業頭脳化センター&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;ITで医療に何ができるのか、一緒に考えましょう！&lt;/p&gt;&lt;div&gt;&lt;h1&gt;医療を支えるシステムは、どう作られる？&lt;/h1&gt;
 &lt;p&gt;産婦人科向け電子カルテを開発する『ミトラ』が開催する、実践型就業体験！&lt;/p&gt;
 &lt;p&gt;あなたのアイデアが、医療の「当り前」を変えるかもしれない。
 実際のシステム開発を題材に、機能の検討からプログラム修正・動作確認までを体験！

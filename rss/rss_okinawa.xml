@@ -1,69 +1,14 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>沖縄のイベント</title><link>https://connpass.com/explore/</link><description>沖縄のイベント情報</description><atom:link href="https://connpass.com/explore/" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>https://raw.githubusercontent.com/sin471/connpass-RSS/refs/heads/main/image/connpass_logo_4.png</url><title>沖縄のイベント</title><link>https://connpass.com/explore/</link></image><language>ja</language><lastBuildDate>Fri, 18 Dec 2026 19:23:22 +0000</lastBuildDate><item><title>【OTTOP主催】空想路線図（を作る！）Vol.2　おかわり編</title><link>https://ottop.connpass.com/event/412960/</link><description>&lt;ul&gt;&lt;li&gt;🗓 開始: 2026年12月19日(土) 11:00&lt;/li&gt;&lt;li&gt;🕐 終了: 2026年12月20日(日) 17:00&lt;/li&gt;&lt;li&gt;📍 会場: 沖縄県立図書館&lt;/li&gt;&lt;li&gt;🏢 住所: 沖縄県那覇市泉崎1-20-1&lt;/li&gt;&lt;/ul&gt;&lt;div&gt;&lt;h1&gt;おきなわ空想路線図を作る！ Vol.2　おかわり編&lt;/h1&gt;
-&lt;p&gt;2025年12月に開催し、好評をいただいた「空想路線図（を作る！）Vol.2」を再び開催します！&lt;/p&gt;
-&lt;p&gt;前回と同じく、今回のテーマも &lt;strong&gt;「限られた資源で『輸送』を設計する」&lt;/strong&gt;。&lt;/p&gt;
-&lt;p&gt;もし、自分たちが交通事業者だったら、どんな路線をつくるだろう？&lt;/p&gt;
-&lt;p&gt;自由に路線を描くだけではなく、限られた予算や車両、人員などの制約の中で、どんな交通ネットワークを実現できるのか。空想の世界でありながら、現実の交通にある制約や仕組みも取り入れながら、路線づくりに挑戦します。&lt;/p&gt;
-&lt;p&gt;参加者はチームに分かれ、架空の交通オペレーターを設立。限られた初期資金をやりくりしながら路線を企画・設計し、GTFSデータとして形にしていきます。&lt;/p&gt;
-&lt;p&gt;最後は、作成した路線を可視化・シミュレーションして、その成果をプレゼンテーション！&lt;/p&gt;
-&lt;p&gt;「自由な空想」から「実際に運行できそうな路線」へ。&lt;/p&gt;
-&lt;p&gt;交通や路線づくりに詳しくなくても大丈夫。アイデアを出し合いながら、データを使って交通を設計する面白さと、ちょっとリアルな交通の世界を体験してみませんか？&lt;/p&gt;
-&lt;h2&gt;開催概要&lt;/h2&gt;
-&lt;p&gt;&lt;strong&gt;イベント名：空想路線図（を作る！）Vol.2 おかわり編&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;日時・会場：&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;2026年12月19日（土）11:00〜17:00
-  沖縄県立図書館 4階ビジネスルーム&lt;/li&gt;
-&lt;li&gt;2026年12月20日（日）11:00〜17:00
-  沖縄県立図書館 4階ビジネスルーム&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;※本ワークショップは2日間を通したチームワークとなるため、両日ともご参加いただける方を対象としています。&lt;/p&gt;
-&lt;p&gt;※見学をご希望の場合は、別途ご相談ください。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;対象：&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;交通や公共交通に興味のある方&lt;/li&gt;
-&lt;li&gt;路線デザインや運行計画に興味のある方&lt;/li&gt;
-&lt;li&gt;GTFSなどの交通データを学んでみたい方&lt;/li&gt;
-&lt;li&gt;データを使ったまちづくりや地域課題の解決に興味のある方&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;※学生の方も大歓迎です。専門知識や事前の経験は問いません。&lt;/p&gt;
-&lt;p&gt;※2日間（12月19日・20日）の両日参加が必要です。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;定員：20名&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;参加費：無料（事前登録制）&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;主催：&lt;/strong&gt; 特定非営利活動法人OTTOP&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;協賛：&lt;/strong&gt; 合同会社MoDip&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;データ提供協力：&lt;/strong&gt; 東京バス株式会社 沖縄営業所&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;技術協力：&lt;/strong&gt; 株式会社オリエンタルコンサルタンツ沖縄支社&lt;/p&gt;
-&lt;h2&gt;プログラム（予定）&lt;/h2&gt;
-&lt;h3&gt;① ルール・目的の説明&lt;/h3&gt;
-&lt;p&gt;チーム分けを行い、架空の交通オペレーターを設立！
-今回のミッションやルール、使える資源について説明します。&lt;/p&gt;
-&lt;h3&gt;② 空想路線づくり&lt;/h3&gt;
-&lt;p&gt;ここだけの設計ツールを使って、オリジナルの交通ネットワークをデザイン！
-限られた予算や車両、人員などを考慮しながら、理想の路線を形にしていきます。&lt;/p&gt;
-&lt;h3&gt;③ データ化と検証&lt;/h3&gt;
-&lt;p&gt;設計した路線をGTFSデータに変換！
-地図上で路線を可視化し、シミュレーションやスコアを通じて、その路線の可能性を検証します。&lt;/p&gt;
-&lt;h3&gt;④ プレゼンテーション・ふりかえり&lt;/h3&gt;
-&lt;p&gt;各チームが設計した路線や、そのコンセプトを発表！
-それぞれのアイデアや工夫を共有しながら、交通を設計する面白さをふりかえります。&lt;/p&gt;
-&lt;h2&gt;参加にあたってのお願い&lt;/h2&gt;
-&lt;p&gt;本ワークショップでは、路線の設計、データ作成、地図での可視化、シミュレーションなどを行います。&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;PCを使用する場面が多いため、可能な限りノートPCをご持参ください。&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;PCをお持ちでない方も、チーム内で協力・サポートしながら進められますので、安心してご参加ください。&lt;/p&gt;
-&lt;p&gt;なお、今回は参加人数やワークショップの進行によって、現在予定している会場では手狭になる可能性があります。
-より快適に実施できる会場についても検討していますので、会場のご提案や情報提供なども大歓迎です！&lt;/p&gt;
-&lt;p&gt;前回参加された方も、初めての方も大歓迎です！&lt;/p&gt;
-&lt;p&gt;皆さんの自由な発想とアイデアをお待ちしています！ん&lt;/p&gt;&lt;/div&gt;</description><guid isPermaLink="false">https://ottop.connpass.com/event/412960/</guid><enclosure url="https://media.connpass.com/thumbs/47/19/47194695fde2e98b17633650b9f30344.png" length="0" type="image/png"/><pubDate>Sun, 13 Dec 2026 01:01:35 +0900</pubDate></item><item><title>沖縄エンジニアHUB もくもく会 #5 〜今年の振り返りと忘年会〜</title><link>https://okinawa-engineer-hub.connpass.com/event/415397/</link><description>&lt;ul&gt;&lt;li&gt;🗓 開始: 2026年12月20日(日) 18:00&lt;/li&gt;&lt;li&gt;🕐 終了: 2026年12月20日(日) 21:00&lt;/li&gt;&lt;li&gt;📍 会場: 株式会社日虹 オフィス&lt;/li&gt;&lt;li&gt;🏢 住所: 沖縄県浦添市牧港2-49-13(黄金ビル3F)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;1年をみんなで振り返って、来年やりたいことを話す、今年最後の会&lt;/p&gt;&lt;div&gt;&lt;p&gt;沖縄エンジニアHUBの、今年最後のもくもく会です。
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>沖縄のイベント</title><link>https://connpass.com/explore/</link><description>沖縄のイベント情報</description><atom:link href="https://connpass.com/explore/" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>https://raw.githubusercontent.com/sin471/connpass-RSS/refs/heads/main/image/connpass_logo_4.png</url><title>沖縄のイベント</title><link>https://connpass.com/explore/</link></image><language>ja</language><lastBuildDate>Sat, 19 Dec 2026 18:59:01 +0000</lastBuildDate><item><title>沖縄エンジニアHUB もくもく会 #5 〜今年の振り返りと忘年会〜</title><link>https://okinawa-engineer-hub.connpass.com/event/415397/</link><description>&lt;ul&gt;&lt;li&gt;🗓 開始: 2026年12月20日(日) 18:00&lt;/li&gt;&lt;li&gt;🕐 終了: 2026年12月20日(日) 21:00&lt;/li&gt;&lt;li&gt;📍 会場: 株式会社日虹 オフィス&lt;/li&gt;&lt;li&gt;🏢 住所: 沖縄県浦添市牧港2-49-13(黄金ビル3F)&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;1年をみんなで振り返って、来年やりたいことを話す、今年最後の会&lt;/p&gt;&lt;div&gt;&lt;p&gt;沖縄エンジニアHUBの、今年最後のもくもく会です。
 今回は、みんなで今年を振り返る回にします。&lt;/p&gt;
 &lt;p&gt;もくもくの時間に、それぞれが今年やったことと、来年やりたいことを書き出します。
 そのあと、ひとりずつ話して、忘年会でその続きを話しましょう。&lt;/p&gt;
 &lt;h2&gt;当日の流れ&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;18:00　集合。ひとことずつ自己紹介&lt;/li&gt;
-&lt;li&gt;18:05　沖縄エンジニアHUBの1年（運営から5分）&lt;/li&gt;
-&lt;li&gt;18:10　振り返りのもくもく&lt;/li&gt;
-&lt;li&gt;19:00　ひとりずつ「今年やったこと・来年やりたいこと」&lt;/li&gt;
+&lt;li&gt;18:05　振り返りのもくもく&lt;/li&gt;
+&lt;li&gt;18:50　ひとりずつ「今年やったこと・来年やりたいこと」&lt;/li&gt;
+&lt;li&gt;19:20　沖縄エンジニアHUBの1年と、来年のこと（運営から10分）&lt;/li&gt;
 &lt;li&gt;19:30　忘年会（オードブルと飲み物）&lt;/li&gt;
 &lt;li&gt;21:00　終わり&lt;/li&gt;
 &lt;/ul&gt;
@@ -116,7 +61,7 @@
 &lt;p&gt;沖縄で働くエンジニアのコミュニティです。参加は無料です（会場費・飲食などの実費がかかる回があります）。&lt;/p&gt;
 &lt;p&gt;何を目的に活動しているのか、これまでどんなことをしてきたのかは、ホームページにまとめています。
 活動の記録も、こちらから読めます。&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://okinawa-engineer-hub.com/" rel="nofollow"&gt;https://okinawa-engineer-hub.com/&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description><guid isPermaLink="false">https://okinawa-engineer-hub.connpass.com/event/415397/</guid><enclosure url="https://media.connpass.com/thumbs/ce/28/ce287da45a0cdf02564279c70d05e1a3.png" length="0" type="image/png"/><pubDate>Thu, 17 Dec 2026 19:35:04 +0900</pubDate></item><item><title>沖縄AI勉強会｜宜野湾で開催する生成AIの実践勉強会</title><link>https://minecraft098.connpass.com/event/416537/</link><description>&lt;ul&gt;&lt;li&gt;🗓 開始: 2026年12月23日(水) 19:30&lt;/li&gt;&lt;li&gt;🕐 終了: 2026年12月23日(水) 21:30&lt;/li&gt;&lt;li&gt;📍 会場: 沖縄ホームページ制作工房「WEBCRAFTS」&lt;/li&gt;&lt;li&gt;🏢 住所: 沖縄県宜野湾市伊佐2-20-15&lt;/li&gt;&lt;li&gt;🏷️ ハッシュタグ: #クロスウェーブ&lt;/li&gt;&lt;/ul&gt;&lt;div&gt;&lt;p&gt;沖縄AI勉強会は、AI検索（GEO）時代に取り残されないための、実践的な生成AI勉強会です。沖縄県宜野湾市を拠点に、毎週金曜日の夜、少人数でじっくり学べるAI・ChatGPT勉強会を開催しています。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://okinawa-engineer-hub.com/" rel="nofollow"&gt;https://okinawa-engineer-hub.com/&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description><guid isPermaLink="false">https://okinawa-engineer-hub.connpass.com/event/415397/</guid><enclosure url="https://media.connpass.com/thumbs/ce/28/ce287da45a0cdf02564279c70d05e1a3.png" length="0" type="image/png"/><pubDate>Sat, 19 Dec 2026 20:34:19 +0900</pubDate></item><item><title>沖縄AI勉強会｜宜野湾で開催する生成AIの実践勉強会</title><link>https://minecraft098.connpass.com/event/416537/</link><description>&lt;ul&gt;&lt;li&gt;🗓 開始: 2026年12月23日(水) 19:30&lt;/li&gt;&lt;li&gt;🕐 終了: 2026年12月23日(水) 21:30&lt;/li&gt;&lt;li&gt;📍 会場: 沖縄ホームページ制作工房「WEBCRAFTS」&lt;/li&gt;&lt;li&gt;🏢 住所: 沖縄県宜野湾市伊佐2-20-15&lt;/li&gt;&lt;li&gt;🏷️ ハッシュタグ: #クロスウェーブ&lt;/li&gt;&lt;/ul&gt;&lt;div&gt;&lt;p&gt;沖縄AI勉強会は、AI検索（GEO）時代に取り残されないための、実践的な生成AI勉強会です。沖縄県宜野湾市を拠点に、毎週金曜日の夜、少人数でじっくり学べるAI・ChatGPT勉強会を開催しています。&lt;/p&gt;
 &lt;p&gt;この勉強会で学べること：&lt;/p&gt;
 &lt;p&gt;ChatGPT・Gemini・Claudeなどの最新LLMの使い方と使い分け
 業務への組み込み方（資料の読み取り、下書き、議事録、問い合わせ対応）
