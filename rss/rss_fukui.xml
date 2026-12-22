@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>福井のイベント</title><link>https://connpass.com/explore/</link><description>福井のイベント情報</description><atom:link href="https://connpass.com/explore/" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>https://raw.githubusercontent.com/sin471/connpass-RSS/refs/heads/main/image/connpass_logo_4.png</url><title>福井のイベント</title><link>https://connpass.com/explore/</link></image><language>ja</language><lastBuildDate>Mon, 21 Dec 2026 22:18:25 +0000</lastBuildDate><item><title>JAWS-UG 福井 #5 リブート1周年！ワークショップ</title><link>https://jawsug-fukui.connpass.com/event/412090/</link><description>&lt;ul&gt;&lt;li&gt;🗓 開始: 2027年1月10日(日) 14:00&lt;/li&gt;&lt;li&gt;🕐 終了: 2027年1月10日(日) 18:30&lt;/li&gt;&lt;li&gt;📍 会場: 永和システムマネジメント　Agile Studio&lt;/li&gt;&lt;li&gt;🏢 住所: 福井県福井市中央1丁目3番5号&lt;/li&gt;&lt;li&gt;🏷️ ハッシュタグ: #jawsug_fukui&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;福井支部リブート1周年！みんなでAWSワークショップしてみるざ&lt;/p&gt;&lt;div&gt;&lt;h1&gt;開催概要&lt;/h1&gt;
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>福井のイベント</title><link>https://connpass.com/explore/</link><description>福井のイベント情報</description><atom:link href="https://connpass.com/explore/" rel="self"/><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>https://raw.githubusercontent.com/sin471/connpass-RSS/refs/heads/main/image/connpass_logo_4.png</url><title>福井のイベント</title><link>https://connpass.com/explore/</link></image><language>ja</language><lastBuildDate>Tue, 22 Dec 2026 20:38:11 +0000</lastBuildDate><item><title>JAWS-UG 福井 #5 リブート1周年！ワークショップ</title><link>https://jawsug-fukui.connpass.com/event/412090/</link><description>&lt;ul&gt;&lt;li&gt;🗓 開始: 2027年1月10日(日) 14:00&lt;/li&gt;&lt;li&gt;🕐 終了: 2027年1月10日(日) 18:30&lt;/li&gt;&lt;li&gt;📍 会場: 永和システムマネジメント　Agile Studio&lt;/li&gt;&lt;li&gt;🏢 住所: 福井県福井市中央1丁目3番5号&lt;/li&gt;&lt;li&gt;🏷️ ハッシュタグ: #jawsug_fukui&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;福井支部リブート1周年！みんなでAWSワークショップしてみるざ&lt;/p&gt;&lt;div&gt;&lt;h1&gt;開催概要&lt;/h1&gt;
 &lt;p&gt;&lt;strong&gt;JAWS-UG 福井支部は、まもなくリブート1周年！&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;JAWS-UG (AWS Users Group – Japan) は AWS を多くの方に知っていただき、活用を推進するために非営利目的で活動をしているユーザーグループです。&lt;/p&gt;
 &lt;p&gt;なかでも JAWS-UG 福井支部は 2012年に設立され、その後、休眠状態となっていたところ、2026年にリブートしたという、地味に歴史のある地方支部です。&lt;/p&gt;
@@ -26,23 +26,24 @@
 &lt;p&gt;特定の1つではなく、&lt;a href="https://catalog.workshops.aws/" rel="nofollow"&gt;AWS Workshop Studio&lt;/a&gt; 等を利用して、各自で任意のものを進めていく会にさせていただきます。&lt;/p&gt;
 &lt;p&gt;「もくもく会だけど、助け合いながら進める」イメージでお願いします。&lt;/p&gt;
 &lt;p&gt;以下のワークショップは、運営メンバーが一通り試しましたので、サポートしながら進めることができます。不安な方はこちらからお選びください。&lt;/p&gt;
-&lt;h4&gt;1. &lt;a href="https://catalog.us-east-1.prod.workshops.aws/workshops/60a6ee4e-e32d-42f5-bd9b-4a2f7c135a72/ja-JP" rel="nofollow"&gt;SIEM on Amazon OpenSearch Service Workshop&lt;/a&gt;&lt;/h4&gt;
-&lt;ul&gt;
-&lt;li&gt;Amazon OpenSearch Service  にセキュリティログ分析基盤を構築し、 セキュリティ対応とその構築を体験するワークショップ&lt;/li&gt;
-&lt;li&gt;当日時間内に、全ステップを完走するのは厳しいです&lt;/li&gt;
-&lt;li&gt;「環境構築」部分を事前に実施しておいていただくとスムーズに開始できます&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h4&gt;2. &lt;a href="https://catalog.us-east-1.prod.workshops.aws/workshops/a9b0eefd-f429-4859-9881-ce3a7f1a4e5f/ja-JP" rel="nofollow"&gt;実践力を鍛えるBootcamp - クラウドネイティブ編&lt;/a&gt;&lt;/h4&gt;
+&lt;p&gt;完全に初めて、という方は 1. 実践力を鍛えるBootcamp がおすすめです。&lt;/p&gt;
+&lt;h4&gt;1. &lt;a href="https://catalog.us-east-1.prod.workshops.aws/workshops/a9b0eefd-f429-4859-9881-ce3a7f1a4e5f/ja-JP" rel="nofollow"&gt;実践力を鍛えるBootcamp - クラウドネイティブ編&lt;/a&gt;&lt;/h4&gt;
 &lt;ul&gt;
 &lt;li&gt;サーバレスアーキテクチャを、シンプルなものからステップバイステップで構築しながら学ぶ、実践的ワークショップ&lt;/li&gt;
 &lt;li&gt;当日時間内に、全ステップを完走するのは厳しいです（時間内では Step1〜4 あたりまでを想定）&lt;/li&gt;
 &lt;li&gt;各ステップの内容は独立しているため、前後関係なく1つずつ実施することが可能です&lt;/li&gt;
 &lt;/ul&gt;
-&lt;h4&gt;3. &lt;a href="https://catalog.us-east-1.prod.workshops.aws/workshops/c770f35f-90a9-4e02-8985-4ef912bddb77/ja-JP" rel="nofollow"&gt;Getting Started with Amazon Bedrock AgentCore&lt;/a&gt;&lt;/h4&gt;
+&lt;h4&gt;2. &lt;a href="https://catalog.us-east-1.prod.workshops.aws/workshops/c770f35f-90a9-4e02-8985-4ef912bddb77/ja-JP" rel="nofollow"&gt;Getting Started with Amazon Bedrock AgentCore&lt;/a&gt;&lt;/h4&gt;
 &lt;ul&gt;
 &lt;li&gt;Amazon Bedrock AgentCore を使って、本番運用に必要な機能を備えたアプリを、段階的に作り上げていくワークショップ&lt;/li&gt;
 &lt;li&gt;当日時間内に、全ステップを完走するのは厳しいです&lt;/li&gt;
-&lt;li&gt;「事前準備」部分を事前に実施しておいていただくとスムーズに開始できます&lt;/li&gt;
+&lt;li&gt;「事前準備」部分、モデルの初回利用開始に時間がかかることがあります、事前に実施しておいていただくとスムーズに開始できます&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4&gt;3. &lt;a href="https://catalog.us-east-1.prod.workshops.aws/workshops/60a6ee4e-e32d-42f5-bd9b-4a2f7c135a72/ja-JP" rel="nofollow"&gt;SIEM on Amazon OpenSearch Service Workshop&lt;/a&gt;&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;Amazon OpenSearch Service  にセキュリティログ分析基盤を構築し、 セキュリティ対応とその構築を体験するワークショップ&lt;/li&gt;
+&lt;li&gt;当日時間内に、全ステップを完走するのは厳しいです&lt;/li&gt;
+&lt;li&gt;「環境構築」部分を事前に実施しておいていただくとスムーズに開始できます&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h4&gt;持ち物、事前準備&lt;/h4&gt;
 &lt;ul&gt;
@@ -182,7 +183,7 @@ JAWS-UG は No sell, No Job です。イベントの趣旨と関係のない宣�
 &lt;p&gt;あなたのクリエイティブで前向きな発言がイベントをより楽しくします。発表者や質問者に対して疑問や意見がある場合は批判や罵り・嘲りではなく提案と課題解決の態度でポジティブな発言を心がけましょう。
 全てのイベントは有志のボランティアにより非営利目的にて運営され、いつでもあなたの手助けを必要としています。お気付きの点があればぜひご協力をお願いいたします。
 私たちはコミュニティへの貢献を通じて社会からの信頼を得ることがより良いビジネスに繋がり、より自分らしい働き方を見つける手段になると信じています。
-AWSのユーザーグループは日本中、世界中に存在し、あなたの参加を待っています。是非コミュニティを通じて世界中の仲間と繋がりましょう。&lt;/p&gt;&lt;/div&gt;</description><guid isPermaLink="false">https://jawsug-fukui.connpass.com/event/412090/</guid><enclosure url="https://media.connpass.com/thumbs/25/a9/25a91733b7ec9231956ea70fe10bc0d0.png" length="0" type="image/png"/><pubDate>Thu, 17 Dec 2026 19:26:18 +0900</pubDate></item><item><title>fukui.vp</title><link>https://fukui-any.connpass.com/event/414006/</link><description>&lt;ul&gt;&lt;li&gt;🗓 開始: 2027年1月17日(日) 13:00&lt;/li&gt;&lt;li&gt;🕐 終了: 2027年1月17日(日) 18:00&lt;/li&gt;&lt;li&gt;📍 会場: 永和システムマネジメント Agile Studio Park FUKUI BASE&lt;/li&gt;&lt;li&gt;🏢 住所: 福井県福井市中央1丁目3番5号&lt;/li&gt;&lt;li&gt;🏷️ ハッシュタグ: #fukui_any&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Vite+ を触ってみる会&lt;/p&gt;&lt;div&gt;&lt;h1&gt;fukui.any #1 — &lt;strong&gt;fukui.vp&lt;/strong&gt; 「Vite+ を触ってみる会」&lt;/h1&gt;
+AWSのユーザーグループは日本中、世界中に存在し、あなたの参加を待っています。是非コミュニティを通じて世界中の仲間と繋がりましょう。&lt;/p&gt;&lt;/div&gt;</description><guid isPermaLink="false">https://jawsug-fukui.connpass.com/event/412090/</guid><enclosure url="https://media.connpass.com/thumbs/25/a9/25a91733b7ec9231956ea70fe10bc0d0.png" length="0" type="image/png"/><pubDate>Tue, 22 Dec 2026 21:50:38 +0900</pubDate></item><item><title>fukui.vp</title><link>https://fukui-any.connpass.com/event/414006/</link><description>&lt;ul&gt;&lt;li&gt;🗓 開始: 2027年1月17日(日) 13:00&lt;/li&gt;&lt;li&gt;🕐 終了: 2027年1月17日(日) 18:00&lt;/li&gt;&lt;li&gt;📍 会場: 永和システムマネジメント Agile Studio Park FUKUI BASE&lt;/li&gt;&lt;li&gt;🏢 住所: 福井県福井市中央1丁目3番5号&lt;/li&gt;&lt;li&gt;🏷️ ハッシュタグ: #fukui_any&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Vite+ を触ってみる会&lt;/p&gt;&lt;div&gt;&lt;h1&gt;fukui.any #1 — &lt;strong&gt;fukui.vp&lt;/strong&gt; 「Vite+ を触ってみる会」&lt;/h1&gt;
 &lt;h2&gt;fukui.any とは？&lt;/h2&gt;
 &lt;p&gt;福井のエンジニアが集まって、興味のある技術や話題について「実際に触ってみたり」「LTしたり」何でもするコミュニティです。&lt;br&gt;
 会ごとにテーマを1つ決めて、みんなで手を動かしながら深掘りしていきます。&lt;/p&gt;
