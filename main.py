@@ -140,9 +140,18 @@ def generate_rss_for_prefecture(prefecture_en: str, prefecture_ja: str, keyword:
     fg.logo("https://raw.githubusercontent.com/sin471/connpass-RSS/refs/heads/main/image/connpass_logo_4.png")
 
     # 取得したイベントのうちこれから開催されるものをRSSエントリーとして追加
+    now = datetime.datetime.now(datetime.timezone.utc)
     added_count = 0
     for event in content.get("events", []):
-        if event.get("started_at") > datetime.datetime.now().isoformat():
+        started_at = event.get("started_at")
+        if not isinstance(started_at, str):
+            continue
+        try:
+            # Python 3.10 の fromisoformat は末尾の Z に未対応。
+            start = datetime.datetime.fromisoformat(started_at.replace("Z", "+00:00"))
+        except ValueError:
+            continue
+        if start.tzinfo is not None and start > now:
             fg = add_entry(fg, event)
             added_count += 1
 
